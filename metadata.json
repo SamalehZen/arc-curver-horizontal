@@ -1,0 +1,8 @@
+{
+  "name": "Nubien AI Studio",
+  "description": "A high-fidelity recreation of a modern AI studio landing page with dark aesthetics and integrated Gemini AI features.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
